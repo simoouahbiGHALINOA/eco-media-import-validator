@@ -1,5 +1,5 @@
 {
-  "name": "eco-media-import-validator",
+  "name": "@eco/media-import-validator",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
