@@ -18,36 +18,28 @@
          height="61"
          style="object-fit:contain; vertical-align:middle; margin:12px 30px;"></a>
 </p>
-<!-- ECO-SYS LICENSE BRANDING END -->
 
-<div align="center">
+# ECO-SYS | MEDIA IMPORT VALIDATOR
 
-# eco-media-import-validator
+### TypeScript CSV validator 📹 for media 🎧 schedules, assets, 📥 and releases ✅️ with bounded 🧰 parsing and 🥡 row-level diagnostics. 🐝 | ECO-SYS
 
-**ECO-SYS | Media Import Validator**
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/simoouahbiGHALINOA/eco-media-import-validator/blob/main/LICENSE.md)
-[![Technology: React and TypeScript](https://img.shields.io/badge/Technology-React%20and%20TypeScript-informational.svg)](https://github.com/simoouahbiGHALINOA/eco-media-import-validator)
-
-</div>
+<p align="center">
+  <strong>MEDIA IMPORT VALIDATOR | ECO-SYS Engineering | Open Collaboration</strong>
+</p>
 
 ---
 
-## Overview
+## Project Overview
 
-**eco-media-import-validator** is the ECO-SYS project for data import validation. It is maintained as
-an independent repository, with its own source, project identity, and release
-history. This README describes this repository specifically; it does not
-replace its project or claim features that are not implemented here.
+**MEDIA IMPORT VALIDATOR** is a repository in the broader ECO-SYS ecosystem.
 
-## Project layout
+TypeScript CSV validator 📹 for media 🎧 schedules, assets, 📥 and releases ✅️ with bounded 🧰 parsing and 🥡 row-level diagnostics. 🐝 | ECO-SYS
 
-- src/ - application or library source.
-- public/ - static assets, when used by this project.
-- .github/workflows/ - repository automation and CI.
-- LICENSE.md - the license terms applying to this repository.
+This repository is maintained as an independent, focused engineering project. It follows the ECO-SYS principles of modularity, interoperability, reliability, security, and responsible resource use.
 
-## Source language metrics
+---
+
+## Language metrics
 
 <!-- language-metrics:start -->
 | Language | Equal starter share | Measured source share | Files | File types | Starter |
@@ -62,36 +54,78 @@ replace its project or claim features that are not implemented here.
 | 🌐 HTML | 12.5% | 0.9% | 2 | `.html, .htm` | [Open](./starters/html/README.md) |
 <!-- language-metrics:end -->
 
-## Development
+## Ecosystem
 
-The primary implementation technology is **React and TypeScript**.
+ECO-SYS is a collection of interconnected applications, infrastructure components, developer tools, and research projects. This repository contributes a focused capability to that environment.
 
-```powershell
-npm ci
-npm run dev
-npm run build
-```
-
-Run the project-specific CI workflow before publishing changes. Add required
-credentials only through the host's secret manager; do not commit secrets.
-
-## ECO-SYS integration
-
-This repository includes an ecosystem config and an AES-256-GCM sealed config. The
-GitHub Actions workflow uses the repository secret `ECO_ENCRYPTION_KEY` to create
-and verify the encrypted artifact. Keep that key in repository Actions secrets;
-never commit the key itself.
-
-## License
-
-This repository's license is documented in [MIT](https://github.com/simoouahbiGHALINOA/eco-media-import-validator/blob/main/LICENSE.md).
-See the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
-for related projects and shared tooling.
+- **Repository:** [simoouahbiGHALINOA/eco-media-import-validator](https://github.com/simoouahbiGHALINOA/eco-media-import-validator)
+- **Ecosystem:** [HYPERSCALE-ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
+- **Official website:** [0661619230.com](https://www.0661619230.com/)
 
 ---
 
-<div align="center">
+## Architecture Direction
 
-[Repository](https://github.com/simoouahbiGHALINOA/eco-media-import-validator) | [README](https://github.com/simoouahbiGHALINOA/eco-media-import-validator#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-media-import-validator/blob/main/LICENSE.md)
+```mermaid
+flowchart LR
+  Source[Repository Source] --> Integration[Shared ECO-SYS Contracts]
+  Integration --> Services[Applications and Services]
+  Services --> Validation[Tests and Validation]
+  Validation --> Delivery[Documentation and Releases]
+```
 
-</div>
+The repository should be developed and reviewed against explicit contracts and verifiable behavior. Where integrations exist, they should remain documented, observable, and independently testable.
+
+---
+
+## Repository Structure
+
+Project-specific paths vary. The repository root and its project documentation are the authoritative guides to the current source, tests, configuration, scripts, and supporting assets.
+
+---
+
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/simoouahbiGHALINOA/eco-media-import-validator.git
+cd eco-media-import-validator
+```
+
+Review the project configuration and documentation for the required runtime, dependencies, and validation commands.
+
+---
+
+## Development
+
+- Keep changes focused and compatible with the existing project structure.
+- Add or update tests for behavioral changes.
+- Do not commit secrets or environment-specific credentials.
+- Document public interfaces and operational requirements.
+- Preserve backward compatibility where practical.
+
+---
+
+## Contributing
+
+Contributions are welcome when they improve correctness, usability, maintainability, documentation, security, or interoperability.
+
+1. Create a focused branch.
+2. Implement and document the change.
+3. Run the relevant validation commands.
+4. Open a pull request with a clear technical summary.
+
+Please distinguish implemented behavior from proposed or experimental work.
+
+---
+
+## License
+
+See [LICENSE](LICENSE) for the repository's license terms.
+
+---
+
+<p align="center">
+  <strong>🌿 ECO-SYS — Build Independently. Integrate Intelligently. Scale Responsibly.</strong>
+</p>
