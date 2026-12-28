@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Github, LogOut, ShieldCheck } from 'lucide-react';
+import { CodeXml, LogOut, ShieldCheck } from 'lucide-react';
 
 type ProtectedUser = {
   id: string;
@@ -135,7 +135,7 @@ export default function ProtectedUsersPage() {
         {pageState === 'signed-out' && (
           <div className="protected-users-actions">
             {loginUrl
-              ? <a className="primary-button" href={loginUrl}><Github size={18} /> Continue with GitHub</a>
+              ? <a className="primary-button" href={loginUrl}><CodeXml size={18} /> Continue with GitHub</a>
               : <p className="protected-users-alert">GitHub sign-in is unavailable until the API URL is configured.</p>}
             <p>First sign-in creates your protected user record. Later sign-ins update the same record.</p>
           </div>
